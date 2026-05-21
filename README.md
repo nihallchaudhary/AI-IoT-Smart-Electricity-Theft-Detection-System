@@ -70,7 +70,7 @@ The project performs:
 
 # Network Architecture
 
-![Architecture](images/network_architecture.jpg)
+![Architecture](images/network_architecture.png)
 
 ---
 
